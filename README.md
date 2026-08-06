@@ -9,6 +9,10 @@ no per-sample search, no labels at inference.**
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.4-ee4c2c.svg)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
+Paweł Batorski<sup>1</sup> · Abtin Pourhadi<sup>1</sup> · Akylgali Aitaza<sup>1</sup> · Przemysław Spurek<sup>2,3</sup> · Paul Swoboda<sup>1</sup>
+
+<sup>1</sup>Heinrich Heine University Düsseldorf · <sup>2</sup>Jagiellonian University · <sup>3</sup>IDEAS Research Institute
+
 <img src="assets/teaser.png" width="100%">
 
 </div>
