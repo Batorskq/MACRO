@@ -1,0 +1,12 @@
+# Python 3.11. Install PyTorch matching your CUDA build first, e.g.
+#   pip install torch==2.4.1 --index-url https://download.pytorch.org/whl/cu121
+torch
+transformers
+datasets
+numpy
+
+# 4-bit NF4 loading for the Qwen3-14B and Mixtral configs
+bitsandbytes
+
+# answer normalisation for the math benchmarks
+sympy

@@ -1,0 +1,17 @@
+# run artifacts and caches
+data/
+results_macro_multibench/
+.cache/
+outputs/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# editors / os
+.vscode/
+.idea/
+.DS_Store
